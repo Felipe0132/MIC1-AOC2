@@ -595,19 +595,19 @@ applicable agreement for further details.
 	(pt 336 624)
 )
 (connector
-	(text "IN_LOAD[9]" (rect 394 608 454 620)(font "Arial" ))
+	(text "IN_LOAD[8]" (rect 394 608 454 620)(font "Arial" ))
 	(pt 384 624)
 	(pt 520 624)
 	(bus)
 )
 (connector
-	(text "IN_LOAD[8..0]" (rect 394 656 467 668)(font "Arial" ))
+	(text "IN_LOAD[7..0]" (rect 394 656 467 668)(font "Arial" ))
 	(pt 384 672)
 	(pt 520 672)
 	(bus)
 )
 (connector
-	(text "IN_LOAD[31..10]" (rect 394 528 478 540)(font "Arial" ))
+	(text "IN_LOAD[31..9]" (rect 394 528 478 540)(font "Arial" ))
 	(pt 384 544)
 	(pt 512 544)
 	(bus)

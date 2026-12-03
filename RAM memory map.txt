@@ -1,20 +1,13 @@
 R A M   M E M O R Y   M A P
------   -----------   -----
+---------------------------
 
-METHOD AREA (byte addressing)
------------
-addr				description
-0x000				Method Area Initial (PC)
-0x0FF				Method Area Final (256 bytes)
+Initial register values (loaded by LOADN)
+PC  = 0x000 (byte address)
+CPP = 0x100 (word address, byte address 0x400)
+LV  = 0x200 (word address, byte address 0x800)
+SP  = 0x200 (word address, byte address 0x800)
 
-LOCAL VARIABLE FRAME (word addressing)
---------------------
-	addr			description
-0x040	(0x100)	Local Variable Frame Initial (LV, SP)
-0x3EF	(0xFBF)	Local Variable Frame Final (944 words / 3776 bytes)
-
-CONSTANT POOL (word addressing)
--------------
-	addr			description
-0x3F0	(0xFC0)	Constant Pool Initial (CPP)
-0x3FF	(0xFFF)	Constant Pool Final (16 words / 64 bytes)
+Region                    Word addresses   Byte addresses
+Method area               --               0x000..0x0FF
+Constant pool (16 words)  0x100..0x10F      0x400..0x43F
+Local variables / stack   0x200..0x3FF      0x800..0xFFF
